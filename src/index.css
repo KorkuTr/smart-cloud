@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: #0f172a; /* Slate 950 */
+  color: white;
+}
+
+@layer components {
+  /* Temel Buton Sınıfı */
+  .btn {
+    @apply inline-flex items-center justify-center rounded-lg px-4 py-2 text-sm font-semibold transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-slate-900 active:scale-95 disabled:pointer-events-none disabled:opacity-60;
+  }
+
+  /* Primary Buton (Indigo/Mavi) */
+  .btn-primary {
+    @apply btn bg-indigo-500 text-white hover:bg-indigo-600 focus:ring-indigo-500 shadow-md shadow-indigo-500/20 hover:shadow-lg hover:shadow-indigo-500/30;
+  }
+
+  /* Danger Buton (Kırmızı - Çıkış Yap için vb.) */
+  .btn-danger {
+    @apply btn bg-red-500/10 text-red-500 hover:bg-red-500 hover:text-white border border-transparent hover:border-red-500 focus:ring-red-500 shadow-sm hover:shadow-md hover:shadow-red-500/20;
+  }
+
+  /* Outline Buton */
+  .btn-outline {
+    @apply btn border border-slate-600 bg-transparent text-slate-300 hover:border-indigo-500 hover:text-indigo-400 focus:ring-indigo-500;
+  }
+}

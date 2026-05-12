@@ -1,0 +1,124 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0b1220;
+  color: white;
+}
+
+/* NAVBAR */
+.navbar {
+  height: 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 25px;
+
+  background: #070b14;
+  border-bottom: 1px solid rgba(255, 165, 0, 0.2);
+}
+
+.navbar-left {
+  font-size: 20px;
+  font-weight: bold;
+  color: #ffb347;
+}
+
+.navbar-right {
+  cursor: pointer;
+  color: #ff5c5c;
+  font-weight: bold;
+}
+
+/* AUTH PAGE */
+.auth-page {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle at top, #1f2937, #0b1220);
+}
+
+.auth-card {
+  width: 350px;
+  background: #111827;
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+
+  border: 1px solid rgba(255, 165, 0, 0.15);
+  box-shadow: 0 10px 40px rgba(0,0,0,0.6);
+}
+
+.auth-card h1 {
+  color: #ffb347;
+  margin-bottom: 5px;
+}
+
+.auth-card p {
+  color: #9ca3af;
+  margin-bottom: 20px;
+}
+
+/* INPUT */
+.auth-card input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 10px;
+
+  border-radius: 10px;
+  border: 1px solid #2d3748;
+
+  background: #0f172a;
+  color: white;
+
+  outline: none;
+}
+
+.auth-card input:focus {
+  border-color: #ffb347;
+}
+
+/* BUTTONS */
+.btn {
+  width: 100%;
+  padding: 11px;
+  margin-top: 10px;
+
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+/* LOGIN */
+.login {
+  background: #3b82f6;
+  color: white;
+}
+.login:hover {
+  background: #2563eb;
+}
+
+/* REGISTER */
+.register {
+  background: #22c55e;
+  color: white;
+}
+.register:hover {
+  background: #16a34a;
+}
+
+/* GOOGLE */
+.google {
+  background: #ffb347;
+  color: #111827;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+.google:hover {
+  background: #ffa31a;
+}
